@@ -1,7 +1,7 @@
 {
- "build": 69,
- "version": "1.69",
- "size": 11760698,
+ "build": 70,
+ "version": "1.70",
+ "size": 11761205,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Neuer Reiter Freunde: Live-Sammlungen, Onlinestatus, Freigabe-Einstellungen, Freunde per QR; Server direkt aus der App einrichten"
+ "notes": "Freunde: fehlende Server-Datenbank wird erkannt, Knopf „Server einrichten“ direkt im Reiter"
 }

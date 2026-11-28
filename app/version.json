@@ -1,7 +1,7 @@
 {
- "build": 67,
- "version": "1.67",
- "size": 11745645,
+ "build": 69,
+ "version": "1.69",
+ "size": 11760698,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Decks als Banner mit Kartenbild, Deckwert mit Veränderung und Wertverlauf, alle Deckpreise auf einmal aktualisieren"
+ "notes": "Neuer Reiter Freunde: Live-Sammlungen, Onlinestatus, Freigabe-Einstellungen, Freunde per QR; Server direkt aus der App einrichten"
 }

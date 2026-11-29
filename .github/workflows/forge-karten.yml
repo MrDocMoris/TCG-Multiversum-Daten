@@ -1,0 +1,25 @@
+name: Forge-Kartenwissen
+on:
+  schedule:
+    - cron: '17 4 * * 2'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  forge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Forge-Kartenskripte holen (nur Kartendateien)
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/Card-Forge/forge /tmp/forge
+          cd /tmp/forge && git sparse-checkout set forge-gui/res/cardsfolder forge-gui/res/tokenscripts
+      - run: python3 tools/build-forge.py /tmp/forge/forge-gui/res /tmp/out
+      - name: Auf Zweig data-forge veröffentlichen (ohne Verlauf)
+        run: |
+          cd /tmp/out
+          printf 'Kartenskripte aus Forge (https://github.com/Card-Forge/forge), GPL-3.0. Aufbereitet für TCG Multiversum.\n' > forge/LIZENZ.txt
+          git init -q -b data-forge
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A && git commit -qm "Forge-Kartenwissen $(date +%F)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data-forge

@@ -1,7 +1,7 @@
 {
- "build": 73,
- "version": "1.73",
- "size": 11775552,
+ "build": 74,
+ "version": "1.74",
+ "size": 11775984,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Online spielen gegen Freunde: virtueller Spieltisch für Magic, Yu-Gi-Oh und Pokémon (1 gegen 1) über den eigenen Server"
+ "notes": "Fehlerbehebung: Serienscan stoppen ohne Fehlfenster, Live-Kartenerkennung wieder aktiv"
 }

@@ -1,7 +1,7 @@
 {
- "build": 86,
- "version": "1.86",
- "size": 11927740,
+ "build": 90,
+ "version": "1.90",
+ "size": 11947991,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Spieltisch Plus, Kartenfähigkeiten/Spielsteine/Manapool, Sprachchat, Fertigdecks per Barcode, Design & Bedienung (heller Modus, Raster, Mehrfachauswahl, Suchsprache …), PC-Version, App-Sperre"
+ "notes": "Forge-Kartenwissen für Magic, Yu-Gi-Oh-Regelhilfe, Effekt-Meldungen, Tisch-Bedienung (Größe, Querformat, Wischen)"
 }

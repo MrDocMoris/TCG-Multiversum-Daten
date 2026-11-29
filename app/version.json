@@ -1,7 +1,7 @@
 {
- "build": 76,
- "version": "1.76",
- "size": 11787072,
+ "build": 86,
+ "version": "1.86",
+ "size": 11927740,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Magic-Regelhilfe am Online-Tisch (Phasen, Mana, Kampf, Commander) und deutscher Kartentext beim Antippen"
+ "notes": "Spieltisch Plus, Kartenfähigkeiten/Spielsteine/Manapool, Sprachchat, Fertigdecks per Barcode, Design & Bedienung (heller Modus, Raster, Mehrfachauswahl, Suchsprache …), PC-Version, App-Sperre"
 }

@@ -1,7 +1,7 @@
 {
- "build": 74,
- "version": "1.74",
- "size": 11775984,
+ "build": 76,
+ "version": "1.76",
+ "size": 11787072,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Fehlerbehebung: Serienscan stoppen ohne Fehlfenster, Live-Kartenerkennung wieder aktiv"
+ "notes": "Magic-Regelhilfe am Online-Tisch (Phasen, Mana, Kampf, Commander) und deutscher Kartentext beim Antippen"
 }

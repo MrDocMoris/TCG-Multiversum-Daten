@@ -14,6 +14,7 @@ def get(url, tries=3):
             if i == tries - 1: raise
             time.sleep(3 * (i + 1))
 index = []
+SKIP_T = {'Secret Lair Drop', 'MTGO Redemption', 'Bundle Land Pack', 'Arena Starter Deck', 'MTGO Theme Deck', 'Spellslinger Starter Kit'}
 
 # ---- Magic: MTGJSON AllDeckFiles ----
 try:
@@ -28,7 +29,7 @@ try:
             for c in d.get(key) or []:
                 sid = (c.get('identifiers') or {}).get('scryfallId')
                 cards.append([sid or '', c.get('name', ''), int(c.get('count') or 1), sec, c.get('setCode', ''), c.get('number', '')])
-        if not cards: continue
+        if not cards or (d.get('type') or '') in SKIP_T: continue
         json.dump({'n': d.get('name'), 't': d.get('type'), 'cards': cards}, open(f'{out}/precon/mtg/{fid}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
         index.append({'g': 'mtg', 'i': fid, 'n': d.get('name'), 's': d.get('code', ''), 'd': d.get('releaseDate') or '', 't': d.get('type') or '', 'c': sum(c[2] for c in cards if c[3] != 'S')})
     print('Magic:', sum(1 for x in index if x['g'] == 'mtg'), 'Decks')

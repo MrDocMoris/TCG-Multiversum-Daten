@@ -1,7 +1,7 @@
 {
- "build": 94,
- "version": "1.94",
- "size": 11959883,
+ "build": 95,
+ "version": "1.95",
+ "size": 11961815,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Einstellungs-Gruppen, Eingabefelder, Scan-Treffer, Yu-Gi-Oh-Suche/Hüllen, nächtliche Server-Preise"
+ "notes": "Farben komplett selbst wählen, Spiel-Designs entfernt"
 }

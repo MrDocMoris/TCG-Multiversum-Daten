@@ -1,7 +1,7 @@
 {
- "build": 91,
- "version": "1.91",
- "size": 11955043,
+ "build": 96,
+ "version": "1.96",
+ "size": 11963246,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Neue Designs mit mehr Spielgefühl (Magic, Yu-Gi-Oh!, Pokémon) und eigene Farben"
+ "notes": "Farben komplett selbst wählen, Einstellungen in Gruppen, Eingabefelder passend zum Design, Scan-Treffer-Fix, bessere Yu-Gi-Oh-Suche"
 }

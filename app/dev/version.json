@@ -1,7 +1,7 @@
 {
- "build": 93,
- "version": "1.93",
- "size": 11953905,
+ "build": 94,
+ "version": "1.94",
+ "size": 11959883,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Erste Test-App (DEV)"
+ "notes": "Einstellungs-Gruppen, Eingabefelder, Scan-Treffer, Yu-Gi-Oh-Suche/Hüllen, nächtliche Server-Preise"
 }

@@ -1,7 +1,7 @@
 {
- "build": 90,
- "version": "1.90",
- "size": 11947991,
+ "build": 91,
+ "version": "1.91",
+ "size": 7410772,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Forge-Kartenwissen für Magic, Yu-Gi-Oh-Regelhilfe, Effekt-Meldungen, Tisch-Bedienung (Größe, Querformat, Wischen)"
+ "notes": "Neue Designs mit mehr Spielgefühl (Magic, Yu-Gi-Oh!, Pokémon) und eigene Farben"
 }

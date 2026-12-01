@@ -1,7 +1,7 @@
 {
- "build": 95,
- "version": "1.95",
- "size": 11961815,
+ "build": 97,
+ "version": "1.97",
+ "size": 12040491,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Farben komplett selbst wählen, Spiel-Designs entfernt"
+ "notes": "Profilbild, Chat, Spieleabende, Challenges, Was kann ich bauen, Nachdruck-Warnung, Verkaufszeitpunkt, Regelhinweise, Übungsgegner, neues Design"
 }

@@ -1,0 +1,9 @@
+{
+ "build": 1,
+ "version": "1.1",
+ "win": "https://github.com/MrDocMoris/cardscan-daten/releases/download/pc-dev-1.1/TCG-Multiversum-DEV-Setup.exe",
+ "appimage": "https://github.com/MrDocMoris/cardscan-daten/releases/download/pc-dev-1.1/TCG-Multiversum-DEV.AppImage",
+ "deb": "https://github.com/MrDocMoris/cardscan-daten/releases/download/pc-dev-1.1/TCG-Multiversum-DEV.deb",
+ "page": "https://github.com/MrDocMoris/cardscan-daten/releases/tag/pc-dev-1.1",
+ "notes": "Erste Test-Version des PC-Programms"
+}

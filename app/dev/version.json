@@ -1,7 +1,7 @@
 {
- "build": 97,
- "version": "1.97",
- "size": 12040491,
+ "build": 100,
+ "version": "1.100",
+ "size": 12047194,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Profilbild, Chat, Spieleabende, Challenges, Was kann ich bauen, Nachdruck-Warnung, Verkaufszeitpunkt, Regelhinweise, Übungsgegner, neues Design"
+ "notes": "Synchronisierung von Sammlung, Decks und Wunschliste am Konto"
 }

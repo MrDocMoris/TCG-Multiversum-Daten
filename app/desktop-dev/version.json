@@ -1,7 +1,7 @@
 {
- "build": 1,
- "version": "1.1",
+ "build": 3,
+ "version": "1.3",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Erste Test-Version des PC-Programms (ohne Scanner)"
+ "notes": "Synchronisierung: Sammlung nach dem Anmelden sofort da, live mit dem Handy"
 }

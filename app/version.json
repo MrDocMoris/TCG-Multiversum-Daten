@@ -1,7 +1,7 @@
 {
- "build": 96,
- "version": "1.96",
- "size": 11963246,
+ "build": 104,
+ "version": "1.104",
+ "size": 12050064,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Farben komplett selbst wählen, Einstellungen in Gruppen, Eingabefelder passend zum Design, Scan-Treffer-Fix, bessere Yu-Gi-Oh-Suche"
+ "notes": "Neu: Synchronisierung (Sammlung auf allen Geräten), Profilbild, Chat, Spieleabende, Challenges, Was kann ich bauen?, Nachdruck-Warnung, Verkaufszeitpunkt, Regelhinweise, Übungsgegner, neues Design, PC-Programm für Windows/Linux"
 }

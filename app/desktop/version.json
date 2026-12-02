@@ -1,0 +1,7 @@
+{
+ "build": 7,
+ "version": "1.7",
+ "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop/TCG-Multiversum-Setup.exe",
+ "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop/TCG-Multiversum.deb",
+ "notes": "Erste Version des PC-Programms"
+}

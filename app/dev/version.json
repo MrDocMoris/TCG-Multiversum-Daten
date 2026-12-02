@@ -1,7 +1,7 @@
 {
- "build": 100,
- "version": "1.100",
- "size": 12047194,
+ "build": 101,
+ "version": "1.101",
+ "size": 12047961,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Synchronisierung von Sammlung, Decks und Wunschliste am Konto"
+ "notes": "Knopf „Jetzt synchronisieren“ in der Sammlung"
 }

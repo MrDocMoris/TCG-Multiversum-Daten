@@ -1,7 +1,7 @@
 {
- "build": 3,
- "version": "1.3",
+ "build": 4,
+ "version": "1.4",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Synchronisierung: Sammlung nach dem Anmelden sofort da, live mit dem Handy"
+ "notes": "Knopf „Jetzt synchronisieren“ in der Sammlung, F5 synchronisiert"
 }

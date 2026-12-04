@@ -18,7 +18,9 @@ async function edhrec(){
   for(const v of views){
     if(seen.has(v.sanitized) || res.length >= 20) continue; seen.add(v.sanitized);
     const avg = await getJ(`https://json.edhrec.com/pages/average-decks/${v.sanitized}.json`); await sleep(400);
-    const lines = findStrLines(avg)[0]; if(!lines){ if(!res.length && !edhrec._dbg){ edhrec._dbg = 1; console.log('Durchschnittsdeck', v.sanitized, avg ? JSON.stringify(avg).slice(0, 600) : 'nicht geladen'); } continue; }
+    let lines = findStrLines(avg)[0];
+    if(!lines && avg){ const cl = (((avg.container || {}).json_dict || {}).cardlists) || []; const names = []; cl.forEach(l => (l.cardviews || []).forEach(c => { if(c.name && !names.includes(c.name)) names.push(c.name); })); if(names.length > 30) lines = names.map(n => '1 ' + n); }
+    if(!lines){ if(!res.length && !edhrec._dbg){ edhrec._dbg = 1; console.log('Durchschnittsdeck', v.sanitized, avg ? JSON.stringify(avg).slice(0, 600) : 'nicht geladen'); } continue; }
     const cards = lines.map(l => { const m = l.match(/^(\d+)\s+(.+)$/); return [+m[1], m[2].replace(/\s*\(.*$/, '').trim()]; });
     res.push({g:'mtg', fmt:'Commander', name:v.name, src:'EDHREC', info:(v.num_decks || '') + ' Decks', url:`https://edhrec.com/commanders/${v.sanitized}`, cmd:v.name, cards});
   }

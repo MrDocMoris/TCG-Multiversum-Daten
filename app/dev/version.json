@@ -1,7 +1,7 @@
 {
- "build": 103,
- "version": "1.103",
- "size": 12048641,
+ "build": 111,
+ "version": "1.111",
+ "size": 12051786,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Stand wie die normale App + nächtliche Server-Preise"
+ "notes": "Schnellschalter Sammler/Händler, Karten auf Deutsch"
 }

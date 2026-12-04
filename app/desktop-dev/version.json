@@ -1,7 +1,7 @@
 {
- "build": 6,
- "version": "1.6",
+ "build": 15,
+ "version": "1.15",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Stand wie das normale PC-Programm"
+ "notes": "Schnellschalter Sammler/Händler, Karten auf Deutsch"
 }

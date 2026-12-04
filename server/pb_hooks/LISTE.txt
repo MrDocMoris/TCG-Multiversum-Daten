@@ -1,0 +1,1 @@
+tcg_kern_lib.js tcg_schema.json tcg_preise_lib.js tcg_kern.pb.js tcg_preise.pb.js

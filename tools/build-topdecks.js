@@ -13,10 +13,12 @@ async function edhrec(){
   const top = await getJ('https://json.edhrec.com/pages/commanders/month.json') || await getJ('https://json.edhrec.com/pages/commanders/year.json');
   const views = []; const walk = o => { if(Array.isArray(o)) o.forEach(walk); else if(o && typeof o === 'object'){ if(o.sanitized && o.name && (o.num_decks || o.inclusion)) views.push(o); Object.values(o).forEach(walk); } };
   walk(top); const seen = new Set();
+  console.log('EDHREC Übersicht:', top ? Object.keys(top).join(',') : 'nicht geladen', '· Commander gefunden:', views.length);
+  if(!views.length && top){ const w2 = o => { if(Array.isArray(o)) o.forEach(w2); else if(o && typeof o === 'object'){ if(o.sanitized && o.name) views.push(o); Object.values(o).forEach(w2); } }; w2(top); }
   for(const v of views){
     if(seen.has(v.sanitized) || res.length >= 20) continue; seen.add(v.sanitized);
     const avg = await getJ(`https://json.edhrec.com/pages/average-decks/${v.sanitized}.json`); await sleep(400);
-    const lines = findStrLines(avg)[0]; if(!lines) continue;
+    const lines = findStrLines(avg)[0]; if(!lines){ if(!res.length && !edhrec._dbg){ edhrec._dbg = 1; console.log('Durchschnittsdeck', v.sanitized, avg ? JSON.stringify(avg).slice(0, 600) : 'nicht geladen'); } continue; }
     const cards = lines.map(l => { const m = l.match(/^(\d+)\s+(.+)$/); return [+m[1], m[2].replace(/\s*\(.*$/, '').trim()]; });
     res.push({g:'mtg', fmt:'Commander', name:v.name, src:'EDHREC', info:(v.num_decks || '') + ' Decks', url:`https://edhrec.com/commanders/${v.sanitized}`, cmd:v.name, cards});
   }

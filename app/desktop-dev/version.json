@@ -1,7 +1,7 @@
 {
- "build": 15,
- "version": "1.15",
+ "build": 23,
+ "version": "1.23",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Schnellschalter Sammler/Händler, Karten auf Deutsch"
+ "notes": "Login mit Einladungscode, Konto & Admin, alles synchronisieren, Infos & Wissen, Suche für alles, Tabelle, Deckbau per Ziehen, Schnelleingabe, Drucken/PDF, TV-Modus"
 }

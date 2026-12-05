@@ -1,7 +1,7 @@
 {
- "build": 104,
- "version": "1.104",
- "size": 12050064,
+ "build": 122,
+ "version": "2.0",
+ "size": 12108576,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Neu: Synchronisierung (Sammlung auf allen Geräten), Profilbild, Chat, Spieleabende, Challenges, Was kann ich bauen?, Nachdruck-Warnung, Verkaufszeitpunkt, Regelhinweise, Übungsgegner, neues Design, PC-Programm für Windows/Linux"
+ "notes": "Version 2.0: Login mit Einladungscode, Konto & Admin-Bereich, alles synchronisieren, nächtliche Server-Preise, Infos & Wissen, Suche für alles, Wischgesten, Benachrichtigungen bei geschlossener App, großes Widget, Updates ohne Neuinstallation, Englisch (Beta)"
 }

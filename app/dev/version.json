@@ -1,7 +1,7 @@
 {
- "build": 120,
- "version": "1.120",
- "size": 12107014,
+ "build": 123,
+ "version": "2.1",
+ "size": 12107172,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Login mit Einladungscode, Konto & Admin-Bereich, alles synchronisieren, Infos & Wissen, Suche für alles, Wischgesten, Benachrichtigungen bei geschlossener App, großes Widget, Updates ohne Neuinstallation, Testliste"
+ "notes": "Version 2.0: Login mit Einladungscode, Konto & Admin-Bereich, alles synchronisieren, nächtliche Server-Preise, Infos & Wissen, Suche für alles, Wischgesten, Benachrichtigungen bei geschlossener App, großes Widget, Updates ohne Neuinstallation, Englisch (Beta)"
 }

@@ -1,11 +1,11 @@
 {
- "build": 120,
+ "build": 123,
  "api": 3,
  "files": [
   {
    "name": "index.html",
-   "sha": "b4e8613abec5b00c86b8b94c188aa59c83ca95cf",
-   "size": 1191212
+   "sha": "b7fff4a5705c1bfad0ddc5e5d083d47ab99b4824",
+   "size": 1191458
   },
   {
    "name": "vision.js",

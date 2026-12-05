@@ -1,0 +1,31 @@
+{
+ "build": 122,
+ "api": 3,
+ "files": [
+  {
+   "name": "index.html",
+   "sha": "134badbcf91423633f1e8b83ddb52cad5e953db5",
+   "size": 1191458
+  },
+  {
+   "name": "vision.js",
+   "sha": "0ecc11f60e6663cd65083f397beeeb4c6dc1830e",
+   "size": 14263
+  },
+  {
+   "name": "capacitor.js",
+   "sha": "2cd41397201590c6a2012af2b9a4b12bf339877e",
+   "size": 40
+  },
+  {
+   "name": "data/ygo.bin",
+   "sha": "de796e138150789e0e054527f1162316e2ada26e",
+   "size": 356528
+  },
+  {
+   "name": "data/ygo-prices.json",
+   "sha": "f4d9714ff5a2be8d605f04a0542a86ad487622ea",
+   "size": 2145634
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "build": 23,
- "version": "1.23",
+ "build": 25,
+ "version": "2.1",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Login mit Einladungscode, Konto & Admin, alles synchronisieren, Infos & Wissen, Suche für alles, Tabelle, Deckbau per Ziehen, Schnelleingabe, Drucken/PDF, TV-Modus"
+ "notes": "Version 2.0: Login mit Einladungscode, Konto & Admin-Bereich, alles synchronisieren, nächtliche Server-Preise, Infos & Wissen (News, Spoiler, Top-Decks, Set-Lexikon, Bann-Warnung), Suche für alles, Tabelle, Deckbau per Ziehen, Schnelleingabe, Drucken/PDF, TV-Modus, Englisch (Beta)"
 }

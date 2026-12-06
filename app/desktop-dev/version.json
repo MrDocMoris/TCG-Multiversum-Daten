@@ -1,7 +1,7 @@
 {
- "build": 27,
- "version": "2.3",
+ "build": 30,
+ "version": "2.6",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Lagerorte mit QR: Lagerort-Seite, neue Lagerorte + Etikett, Einlagern-Modus, Umlagern, Inventur-Abgleich; Synchronisierung: verspätete ältere Stände werden ignoriert"
+ "notes": "Lagerort-Etiketten immer 40 × 30 mm für Etikettendrucker (z. B. Katasymbol): Schwarz-Weiß, QR pixelgenau, PNG oder PDF"
 }

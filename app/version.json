@@ -1,7 +1,7 @@
 {
- "build": 126,
- "version": "2.4",
- "size": 12113038,
+ "build": 127,
+ "version": "2.5",
+ "size": 12114673,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Version 2.4: Lagerorte mit QR (Lagerort-Seite, neue Lagerorte + Etikett, Einlagern-Modus, Umlagern, Inventur-Abgleich); Synchronisierung zuverlässiger"
+ "notes": "Lagerort-Etiketten immer 40 × 30 mm für Etikettendrucker (z. B. Katasymbol): Schwarz-Weiß, QR pixelgenau, PNG oder PDF"
 }

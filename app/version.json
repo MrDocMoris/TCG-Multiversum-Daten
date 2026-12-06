@@ -1,7 +1,7 @@
 {
- "build": 122,
- "version": "2.0",
- "size": 12108576,
+ "build": 126,
+ "version": "2.4",
+ "size": 12113038,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Version 2.0: Login mit Einladungscode, Konto & Admin-Bereich, alles synchronisieren, nächtliche Server-Preise, Infos & Wissen, Suche für alles, Wischgesten, Benachrichtigungen bei geschlossener App, großes Widget, Updates ohne Neuinstallation, Englisch (Beta)"
+ "notes": "Version 2.4: Lagerorte mit QR (Lagerort-Seite, neue Lagerorte + Etikett, Einlagern-Modus, Umlagern, Inventur-Abgleich); Synchronisierung zuverlässiger"
 }

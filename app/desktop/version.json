@@ -1,7 +1,7 @@
 {
- "build": 24,
- "version": "2.0",
+ "build": 28,
+ "version": "2.4",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop/TCG-Multiversum-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop/TCG-Multiversum.deb",
- "notes": "Version 2.0: Login mit Einladungscode, Konto & Admin-Bereich, alles synchronisieren, nächtliche Server-Preise, Infos & Wissen (News, Spoiler, Top-Decks, Set-Lexikon, Bann-Warnung), Suche für alles, Tabelle, Deckbau per Ziehen, Schnelleingabe, Drucken/PDF, TV-Modus, Englisch (Beta)"
+ "notes": "Version 2.4: Lagerorte mit QR (Lagerort-Seite, neue Lagerorte + Etikett, Einlagern-Modus, Umlagern, Inventur-Abgleich); Synchronisierung zuverlässiger"
 }

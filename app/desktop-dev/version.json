@@ -1,7 +1,7 @@
 {
- "build": 30,
- "version": "2.6",
+ "build": 32,
+ "version": "2.8",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Lagerort-Etiketten immer 40 × 30 mm für Etikettendrucker (z. B. Katasymbol): Schwarz-Weiß, QR pixelgenau, PNG oder PDF"
+ "notes": "Alle Etiketten (Lagerorte, QR pro Karte, Preisschilder) jetzt 40 × 30 mm für Etikettendrucker wie Katasymbol"
 }

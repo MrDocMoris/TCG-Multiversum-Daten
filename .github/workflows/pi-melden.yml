@@ -1,0 +1,21 @@
+name: Pi über neue Version informieren
+
+# Nach jeder Veröffentlichung (Browser-Version oder Server-Erweiterungen) dem eigenen Server Bescheid geben.
+# Der Pi prüft dann selbst bei GitHub und lädt nur, was sich geändert hat.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "server/**"
+  workflow_dispatch:
+
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Pi anstupsen
+        run: |
+          sleep 20
+          curl -sS -m 20 -X POST https://multiversum.mrdocmoris-multiversum.de/api/tcg/update-ping || echo "Pi nicht erreichbar – er prüft sonst alle 10 Minuten selbst"

@@ -1,7 +1,7 @@
 {
- "build": 130,
- "version": "2.8",
- "size": 12113744,
+ "build": 132,
+ "version": "2.10",
+ "size": 12117088,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Alle Etiketten (Lagerorte, QR pro Karte, Preisschilder) jetzt 40 × 30 mm für Etikettendrucker wie Katasymbol"
+ "notes": "Neuer Reiter „Händler“ mit QR-Scanner (Lagerort → alle Karten, Karte/Preisschild → Karte); Lagerorte und Etiketten nur noch dort; Sammlungs-Menü kompakter"
 }

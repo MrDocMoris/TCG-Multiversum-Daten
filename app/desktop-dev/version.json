@@ -1,7 +1,7 @@
 {
- "build": 37,
- "version": "2.13",
+ "build": 38,
+ "version": "2.14",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Sammlungen gehören fest zum Konto (eigene Daten je Konto beim Kontowechsel)"
+ "notes": "Testliste: Abhaken ohne Springen, Neue Meldung (Fehler/Idee/Frage) jederzeit, Meine Meldungen; Sammlungen gehören zum Konto"
 }

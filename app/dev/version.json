@@ -1,7 +1,7 @@
 {
- "build": 134,
- "version": "2.12",
- "size": 12120555,
+ "build": 135,
+ "version": "2.13",
+ "size": 12121188,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Weniger Auswahl: Stufen Einfach/Sammler/Händler, 5 Reiter, aufgeräumte Startseite, kürzere Menüs, schlanke Einstellungen, Funktionen anpassen"
+ "notes": "Sammlungen gehören fest zum Konto (eigene Daten je Konto beim Kontowechsel)"
 }

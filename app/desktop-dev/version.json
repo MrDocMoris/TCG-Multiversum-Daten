@@ -1,7 +1,7 @@
 {
- "build": 36,
- "version": "2.12",
+ "build": 37,
+ "version": "2.13",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Weniger Auswahl: Stufen Einfach/Sammler/Händler, 5 Reiter, aufgeräumte Startseite, kürzere Menüs, schlanke Einstellungen, Funktionen anpassen"
+ "notes": "Sammlungen gehören fest zum Konto (eigene Daten je Konto beim Kontowechsel)"
 }

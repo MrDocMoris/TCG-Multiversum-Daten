@@ -1,7 +1,7 @@
 {
- "build": 136,
- "version": "2.14",
- "size": 12123100,
+ "build": 137,
+ "version": "2.15",
+ "size": 12123659,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Testliste: Abhaken ohne Springen, Neue Meldung (Fehler/Idee/Frage) jederzeit, Meine Meldungen; Sammlungen gehören zum Konto"
+ "notes": "Testliste wie bei Familien-Multiversum: Bericht kopieren, Fertig, Markierung entfernen, Neue Meldung, Meine Meldungen"
 }

@@ -1,7 +1,7 @@
 {
- "build": 132,
- "version": "2.10",
- "size": 12117088,
+ "build": 134,
+ "version": "2.12",
+ "size": 12120555,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Neuer Reiter „Händler“ mit QR-Scanner (Lagerort → alle Karten, Karte/Preisschild → Karte); Lagerorte und Etiketten nur noch dort; Sammlungs-Menü kompakter"
+ "notes": "Weniger Auswahl: Stufen Einfach/Sammler/Händler, 5 Reiter, aufgeräumte Startseite, kürzere Menüs, schlanke Einstellungen, Funktionen anpassen"
 }

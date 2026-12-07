@@ -1,7 +1,7 @@
 {
- "build": 34,
- "version": "2.10",
+ "build": 36,
+ "version": "2.12",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Neuer Reiter „Händler“ mit QR-Scanner (Lagerort → alle Karten, Karte/Preisschild → Karte); Lagerorte und Etiketten nur noch dort; Sammlungs-Menü kompakter"
+ "notes": "Weniger Auswahl: Stufen Einfach/Sammler/Händler, 5 Reiter, aufgeräumte Startseite, kürzere Menüs, schlanke Einstellungen, Funktionen anpassen"
 }

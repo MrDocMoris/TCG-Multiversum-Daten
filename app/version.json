@@ -1,7 +1,7 @@
 {
- "build": 131,
- "version": "2.9",
- "size": 12118546,
+ "build": 145,
+ "version": "2.23",
+ "size": 12125811,
  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Neuer Reiter „Händler“ mit QR-Scanner (Lagerort → alle Karten, Karte/Preisschild → Karte); Lagerorte und Etiketten nur noch dort; Sammlungs-Menü kompakter"
+ "notes": "Weniger Auswahl (Stufen Einfach/Sammler/Händler, 5 Reiter, kürzere Menüs), Sammlungen gehören zum Konto, Testliste wie bei Familien-Multiversum, Stabilität & Barrierefreiheit"
 }

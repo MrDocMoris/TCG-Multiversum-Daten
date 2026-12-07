@@ -1,7 +1,7 @@
 {
- "build": 39,
- "version": "2.15",
+ "build": 46,
+ "version": "2.22",
  "win": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV-Setup.exe",
  "deb": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/desktop-dev/TCG-Multiversum-DEV.deb",
- "notes": "Testliste wie bei Familien-Multiversum: Bericht kopieren, Fertig, Markierung entfernen, Neue Meldung, Meine Meldungen"
+ "notes": "Weniger Auswahl (Stufen Einfach/Sammler/Händler, 5 Reiter, kürzere Menüs), Sammlungen gehören zum Konto, Testliste wie bei Familien-Multiversum, Stabilität & Barrierefreiheit"
 }

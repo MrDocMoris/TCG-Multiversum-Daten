@@ -1,7 +1,9 @@
 {
- "build": 144,
- "version": "2.22",
- "size": 12124381,
- "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
- "notes": "Weniger Auswahl (Stufen Einfach/Sammler/Händler, 5 Reiter, kürzere Menüs), Sammlungen gehören zum Konto, Testliste wie bei Familien-Multiversum, Stabilität & Barrierefreiheit"
+  "build": 163,
+  "version": "2.41",
+  "size": 13291977,
+  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
+  "notes": "Automatische Updates ohne APK: App-Dateien werden im Hintergrund geladen und beim nächsten Öffnen aktiv (mit automatischem Zurückspringen bei Fehlern)",
+  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=163",
+  "minNative": 163
 }

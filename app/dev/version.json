@@ -1,9 +1,10 @@
 {
-  "build": 163,
-  "version": "2.41",
-  "size": 13291977,
+  "build": 164,
+  "version": "2.42",
+  "size": 13292059,
   "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
-  "notes": "Automatische Updates ohne APK: App-Dateien werden im Hintergrund geladen und beim nächsten Öffnen aktiv (mit automatischem Zurückspringen bei Fehlern)",
-  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=163",
-  "minNative": 163
+  "notes": "Automatisches Update repariert (Prüfsumme). Ab dieser Version kommen Updates ohne APK.",
+  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=164",
+  "checksum": "9728ff220206959f423af3852d3907f37d4af4707bc960d414e193ef1c4c8d9b",
+  "minNative": 164
 }

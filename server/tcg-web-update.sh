@@ -4,7 +4,7 @@
 # Aufruf im Ordner, in dem „pocketbase“ liegt:  sh tcg-web-update.sh
 # Läuft nachts per Cron und auf Knopfdruck im Admin-Bereich der App.
 set -e
-RAW=https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main
+RAW=https://git.mrdocmoris-multiversum.de/maurice/TCG-Multiversum-Daten/raw/branch/main
 HERE="$(cd "$(dirname "$0")" && pwd)"
 # Eigenständige Browser-Veröffentlichung (MAIN + DEV) standardmäßig pausiert.
 # Vorhandene pb_public-Dateien und Android-Update-Kanäle bleiben unverändert.

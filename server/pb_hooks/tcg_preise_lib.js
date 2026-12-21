@@ -4,8 +4,8 @@
 // und schreibt Preise + Wertverlauf zurück. Die App übernimmt das beim nächsten Öffnen.
 module.exports = {
   run: (app, onlyOwner) => {
-    const CM = "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/data-cm/cm/";
-    const YGO = "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/data/ygo-prices.json";
+    const CM = "https://git.mrdocmoris-multiversum.de/maurice/TCG-Multiversum-Daten/raw/branch/data-cm/cm/";
+    const YGO = "https://git.mrdocmoris-multiversum.de/maurice/TCG-Multiversum-Daten/raw/branch/main/data/ygo-prices.json";
     const get = (url) => {
       try {
         const r = $http.send({ url: url, method: "GET", timeout: 120 });

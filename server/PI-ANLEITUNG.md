@@ -3,7 +3,7 @@
 ## 1. Einmalig: Update-Skript holen (Terminal)
 ```
 cd ~/pocketbase
-wget -O tcg-web-update.sh https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/server/tcg-web-update.sh
+wget -O tcg-web-update.sh https://git.mrdocmoris-multiversum.de/maurice/TCG-Multiversum-Daten/raw/branch/main/server/tcg-web-update.sh
 sh tcg-web-update.sh
 ```
 Danach lädt das Skript jede Nacht (Cron 4:30) die Server-Erweiterungen (`pb_hooks`).

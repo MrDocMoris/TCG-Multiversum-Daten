@@ -1,19 +1,25 @@
 #!/bin/sh
-# TCG Multiversum: Browser-Version (normal unter /, DEV unter /dev/) und Server-Erweiterungen (pb_hooks)
-# auf dem eigenen Server laden bzw. aktualisieren.
+# TCG Multiversum: Server-Erweiterungen (pb_hooks) auf dem eigenen Server aktualisieren.
+# Browser-Version (normal und DEV) ist standardmäßig pausiert und nur explizit aktivierbar.
 # Aufruf im Ordner, in dem „pocketbase“ liegt:  sh tcg-web-update.sh
 # Läuft nachts per Cron und auf Knopfdruck im Admin-Bereich der App.
 set -e
 RAW=https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main
 HERE="$(cd "$(dirname "$0")" && pwd)"
-DIR="$HERE/pb_public"
-FILES="index.html vision.js capacitor.js manifest.webmanifest sw.js icon-192.png icon-512.png data/ygo.bin data/ygo-prices.json"
-for SUB in "" "dev/"; do
-  mkdir -p "$DIR/${SUB}data"
-  for f in $FILES; do
-    wget -q -O "$DIR/$SUB$f.neu" "$RAW/docs/$SUB$f" && mv "$DIR/$SUB$f.neu" "$DIR/$SUB$f" || rm -f "$DIR/$SUB$f.neu"
+# Eigenständige Browser-Veröffentlichung (MAIN + DEV) standardmäßig pausiert.
+# Vorhandene pb_public-Dateien und Android-Update-Kanäle bleiben unverändert.
+if [ "${TCG_ENABLE_BROWSER_DEPLOY:-0}" = "1" ]; then
+  DIR="$HERE/pb_public"
+  FILES="index.html vision.js capacitor.js manifest.webmanifest sw.js icon-192.png icon-512.png data/ygo.bin data/ygo-prices.json"
+  for SUB in "" "dev/"; do
+    mkdir -p "$DIR/${SUB}data"
+    for f in $FILES; do
+      wget -q -O "$DIR/$SUB$f.neu" "$RAW/docs/$SUB$f" && mv "$DIR/$SUB$f.neu" "$DIR/$SUB$f" || rm -f "$DIR/$SUB$f.neu"
+    done
   done
-done
+else
+  echo "Browser-Aktualisierung (MAIN + DEV) pausiert"
+fi
 
 # Server-Erweiterungen (pb_hooks): PocketBase lädt sie bei Änderungen automatisch neu.
 # Ordner: --hooksDir des laufenden PocketBase, sonst „pb_hooks“ neben dem Programm.
@@ -32,4 +38,4 @@ done
 
 # Skript selbst aktuell halten
 wget -q -O "$0.neu" "$RAW/server/tcg-web-update.sh" && mv "$0.neu" "$0" || rm -f "$0.neu"
-echo "TCG Multiversum aktualisiert: Browser-Version (normal + DEV) und Server-Erweiterungen ($(date '+%d.%m.%Y %H:%M'))"
+echo "TCG Multiversum: Server-Aktualisierung abgeschlossen ($(date '+%d.%m.%Y %H:%M'))"

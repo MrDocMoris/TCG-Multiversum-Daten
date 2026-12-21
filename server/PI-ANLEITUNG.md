@@ -6,8 +6,9 @@ cd ~/pocketbase
 wget -O tcg-web-update.sh https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/server/tcg-web-update.sh
 sh tcg-web-update.sh
 ```
-Danach lädt das Skript jede Nacht (Cron 4:30) die Browser-Version **und** die Server-Erweiterungen (pb_hooks).
-PocketBase lädt neue Erweiterungen selbst neu. Ab jetzt geht das auch per Knopf: App → Konto verwalten → Admin-Bereich → „Server aktualisieren“.
+Danach lädt das Skript jede Nacht (Cron 4:30) die Server-Erweiterungen (`pb_hooks`).
+Die eigenständige Browser-Veröffentlichung (MAIN unter `/`, DEV unter `/dev/`) ist pausiert. Das Skript verändert die vorhandenen Browser-Dateien nicht; die Android-Update-Dateien unter `app/` und die älteren Rohdateien unter `docs/` bleiben erhalten. Die Pause gilt nach Übernahme dieses Skripts auf dem Pi. Falls die Browser-Veröffentlichung später ausdrücklich wieder benötigt wird, kann sie mit `TCG_ENABLE_BROWSER_DEPLOY=1 sh tcg-web-update.sh` einmalig aktiviert werden.
+PocketBase lädt neue Erweiterungen selbst neu. Das geht auch per Knopf: App → Konto verwalten → Admin-Bereich → „Server aktualisieren“.
 
 Die Erweiterungen richten die Datenbank beim Start selbst ein, schalten die nächtliche Sicherung von pb_data ein (3 Uhr, 7 Stände, zu finden im PocketBase-Admin unter Settings → Backups) und machen den ältesten Spieler zum Admin.
 

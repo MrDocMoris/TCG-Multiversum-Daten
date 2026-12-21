@@ -17,16 +17,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: https://github.com/actions/checkout@v4
+      - uses: https://github.com/actions/setup-node@v4
         with:
           node-version: 22
       - name: Neue und kommende Sets sammeln
         run: node tools/build-set-news.js
       - name: Speichern
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
+          git config user.name "forgejo-actions"
+          git config user.email "actions@git.mrdocmoris-multiversum.de"
           git add data/set-news.json
           if git diff --cached --quiet; then echo "Keine Aenderungen"; exit 0; fi
           git commit -m "Set-Neuigkeiten aktualisiert ($(date +%d.%m.%Y))"

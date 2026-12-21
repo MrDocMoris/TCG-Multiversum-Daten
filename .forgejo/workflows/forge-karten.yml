@@ -9,7 +9,7 @@ jobs:
   forge:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: https://github.com/actions/checkout@v4
       - name: Forge-Kartenskripte holen (nur Kartendateien)
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse https://github.com/Card-Forge/forge /tmp/forge
@@ -20,6 +20,6 @@ jobs:
           cd /tmp/out
           printf 'Kartenskripte aus Forge (https://github.com/Card-Forge/forge), GPL-3.0. Aufbereitet für TCG Multiversum.\n' > forge/LIZENZ.txt
           git init -q -b data-forge
-          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git config user.name "forgejo-actions"; git config user.email "actions@git.mrdocmoris-multiversum.de"
           git add -A && git commit -qm "Forge-Kartenwissen $(date +%F)"
-          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data-forge
+          git push -qf "https://actions:${{ secrets.GITHUB_TOKEN }}@${GITHUB_SERVER_URL#https://}/${GITHUB_REPOSITORY}.git" data-forge

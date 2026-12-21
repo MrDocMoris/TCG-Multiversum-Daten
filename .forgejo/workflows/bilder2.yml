@@ -12,7 +12,7 @@ on:
   push:
     paths:
       - tools/build-hashes.js
-      - .github/workflows/bilder2.yml
+      - .forgejo/workflows/bilder2.yml
 
 permissions:
   contents: write
@@ -24,16 +24,16 @@ jobs:
     env:
       NODE_OPTIONS: --max-old-space-size=6144
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: https://github.com/actions/checkout@v4
+      - uses: https://github.com/actions/setup-node@v4
         with:
           node-version: 22
       - name: Werkzeuge installieren
         run: cd tools && npm i --no-audit --no-fund sharp
       - name: Git einrichten
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
+          git config user.name "forgejo-actions"
+          git config user.email "actions@git.mrdocmoris-multiversum.de"
       - name: Pokémon-Fingerabdrücke
         run: node tools/build-hashes.js pkm
       - name: Pokémon speichern

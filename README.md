@@ -1,5 +1,7 @@
 # cardscan-daten (TCG Multiversum)
 
+> Läuft seit 21.12.2026 auf dem eigenen Forgejo (git.mrdocmoris-multiversum.de). GitHub ist nur noch Spiegel.
+
 Öffentliche Daten für die App „TCG Multiversum“ (früher CardScan) (privates Repo `cardscan`).
 
 - `data/ygo-prices.json` – Cardmarket-Preise je Yu-Gi-Oh-Druck (Set-Code + Seltenheit), alle zwei Tage automatisch erzeugt

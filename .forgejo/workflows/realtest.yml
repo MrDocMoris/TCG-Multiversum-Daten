@@ -15,15 +15,15 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: https://github.com/actions/checkout@v4
+      - uses: https://github.com/actions/setup-node@v4
         with:
           node-version: 22
       - run: cd tools && npm i --no-audit --no-fund sharp
       - run: node tools/realtest.js | tee data/realtest.txt
       - run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
+          git config user.name "forgejo-actions"
+          git config user.email "actions@git.mrdocmoris-multiversum.de"
           git add data/realtest.txt
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Test mit echten Fotos ($(date +%d.%m.%Y))"

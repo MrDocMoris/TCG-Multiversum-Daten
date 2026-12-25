@@ -51,3 +51,61 @@ json.dump(tok, open(f'{out}/forge/tokens.json', 'w'), ensure_ascii=False, separa
 json.dump({'v': 1, 'cards': n, 'tokens': len(tok), 'quelle': 'Forge (GPL-3) github.com/Card-Forge/forge'}, open(f'{out}/forge/info.json', 'w'))
 print('Karten:', n, 'Spielsteine:', len(tok))
 if n < 20000: sys.exit('zu wenige Karten')
+
+# ----- Zweite Fassung (Ordner aus sys.argv[3]) für neuere App-Versionen: vollständiger, die erste bleibt unverändert -----
+# Je Karte zusätzlich: E = Ersatzeffekte (R:-Zeilen), alle benutzten SVars, M = Art der Rückseite, F = weitere Seiten mit Kopfdaten.
+# Spielsteine bekommen ihre Auslöser, Dauerwirkungen und SVars. Beschreibungstexte entfallen.
+if len(sys.argv) > 3:
+    out2 = sys.argv[3]; os.makedirs(f'{out2}/forge', exist_ok=True)
+    DROP2 = re.compile(r'\s*\|\s*(?:SpellDescription|TriggerDescription|StackDescription|Description|TgtPrompt|SelectPrompt|ChoicePrompt|ChooserPrompt|VoteMessage|AILogic|AITgts|AIPreference|PrecostDesc|CostDesc|AiAttackController|IsCurse|AITgtOwn|AILifeThreshold|AIManaPref|AIPaymentPreference|AINoRecursiveCheck|AIPhyrexianPayment|AIValidTgts|AIMaxAmount|AIXMax|AIEvaluation\w*|NeedsToPlay\w*)\$[^|]*')
+    KOPF = {'Name': 'n', 'ManaCost': 'mc', 'Types': 't', 'PT': 'pt', 'Loyalty': 'loy', 'Defense': 'def', 'Colors': 'c'}
+    LISTE = {'A': 'A', 'T': 'T', 'S': 'R', 'R': 'E', 'K': 'K'}
+    WORT = re.compile(r'[A-Za-z0-9_]+')
+    def seiten(text):
+        """Alle Seiten einer Kartendatei; von den SVars bleiben nur die, die irgendwo benutzt werden"""
+        alle, cur, art = [], {}, ''
+        for ln in text.split('\n'):
+            ln = ln.strip()
+            if ln == 'ALTERNATE': alle.append(cur); cur = {}; continue
+            k, _, v = ln.partition(':'); v = v.strip()
+            if not _: continue
+            if k == 'AlternateMode': art = v
+            elif k in KOPF: cur.setdefault(KOPF[k], v)
+            elif k in LISTE: cur.setdefault(LISTE[k], []).append(DROP2.sub('', v))
+            elif k == 'SVar':
+                a, _, b = v.partition(':')
+                if _: cur.setdefault('S', {})[a] = DROP2.sub('', b.strip())
+        alle.append(cur)
+        for f in alle:
+            sv = f.get('S')
+            if not sv: continue
+            offen = [w for l in 'ATREK' for x in f.get(l, []) for w in WORT.findall(x)]; da = set()
+            while offen:
+                w = offen.pop()
+                if w in sv and w not in da: da.add(w); offen.extend(WORT.findall(sv[w]))
+            f['S'] = {k: v for k, v in sv.items() if k in da}
+            if not f['S']: del f['S']
+        return alle, art
+    shards2, n2 = [dict() for _ in range(64)], 0
+    for f in sorted(glob.glob(f'{src}/cardsfolder/**/*.txt', recursive=True)):
+        alle, art = seiten(open(f, encoding='utf-8', errors='replace').read())
+        name = alle[0].get('n')
+        if not name: continue
+        rec = {k: v for k, v in alle[0].items() if k in 'ATRESK' and v}
+        if len(alle) > 1: rec['M'] = art or '?'; rec['F'] = [{k: v for k, v in x.items() if v} for x in alle[1:]]
+        if 'c' in alle[0]: rec['c'] = alle[0]['c']
+        if not rec: continue
+        shards2[h(name)][name.lower()] = rec; n2 += 1
+    for i, s in enumerate(shards2):
+        json.dump(s, open(f'{out2}/forge/{i:02d}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    tok2 = {}
+    for f in sorted(glob.glob(f'{src}/tokenscripts/*.txt')):
+        alle, art = seiten(open(f, encoding='utf-8', errors='replace').read()); d, key = alle[0], os.path.basename(f)[:-4]
+        t = {'n': d.get('n') or key, 'pt': d.get('pt', ''), 't': d.get('t', ''), 'c': d.get('c', ''), 'k': d.get('K', []), 'a': d.get('A', [])}
+        t.update({k: d[k] for k in 'TRES' if d.get(k)})
+        if len(alle) > 1: t['F'] = [{k: v for k, v in x.items() if v} for x in alle[1:]]
+        tok2[key] = t
+    json.dump(tok2, open(f'{out2}/forge/tokens.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({'v': 2, 'cards': n2, 'tokens': len(tok2), 'quelle': 'Forge (GPL-3) github.com/Card-Forge/forge'}, open(f'{out2}/forge/info.json', 'w'))
+    print('Fassung 2, Karten:', n2, 'Spielsteine:', len(tok2))
+    if n2 < 20000: sys.exit('zu wenige Karten in Fassung 2')

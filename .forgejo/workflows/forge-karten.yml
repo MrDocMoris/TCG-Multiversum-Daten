@@ -14,8 +14,9 @@ jobs:
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse https://github.com/Card-Forge/forge /tmp/forge
           cd /tmp/forge && git sparse-checkout set forge-gui/res/cardsfolder forge-gui/res/tokenscripts
-      - run: python3 tools/build-forge.py /tmp/forge/forge-gui/res /tmp/out
-      - name: Auf Zweig data-forge veröffentlichen (ohne Verlauf)
+      - run: python3 tools/build-forge.py /tmp/forge/forge-gui/res /tmp/out /tmp/out2
+      - name: Auf Zweig data-forge veröffentlichen (ohne Verlauf), nur vom Hauptzweig aus
+        if: github.ref_name == 'main'
         run: |
           cd /tmp/out
           printf 'Kartenskripte aus Forge (https://github.com/Card-Forge/forge), GPL-3.0. Aufbereitet für TCG Multiversum.\n' > forge/LIZENZ.txt
@@ -23,3 +24,11 @@ jobs:
           git config user.name "forgejo-actions"; git config user.email "actions@git.mrdocmoris-multiversum.de"
           git add -A && git commit -qm "Forge-Kartenwissen $(date +%F)"
           git push -qf "https://actions:${{ secrets.GITHUB_TOKEN }}@${GITHUB_SERVER_URL#https://}/${GITHUB_REPOSITORY}.git" data-forge
+      - name: Vollständigere Fassung für neuere App-Versionen auf Zweig data-forge2 (ohne Verlauf)
+        run: |
+          cd /tmp/out2
+          printf 'Kartenskripte aus Forge (https://github.com/Card-Forge/forge), GPL-3.0. Aufbereitet für TCG Multiversum.\n' > forge/LIZENZ.txt
+          git init -q -b data-forge2
+          git config user.name "forgejo-actions"; git config user.email "actions@git.mrdocmoris-multiversum.de"
+          git add -A && git commit -qm "Forge-Kartenwissen, Fassung 2 $(date +%F)"
+          git push -qf "https://actions:${{ secrets.GITHUB_TOKEN }}@${GITHUB_SERVER_URL#https://}/${GITHUB_REPOSITORY}.git" data-forge2

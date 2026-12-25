@@ -1,10 +1,10 @@
 {
-  "build": 175,
-  "version": "2.53",
-  "size": 12618575,
+  "build": 177,
+  "version": "2.55",
+  "size": 12677197,
   "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
-  "notes": "Schlanker und schneller (Slim), Magic: Versorgung als eigener Schritt, genau einmal ziehen, nur wer am Zug ist darf weiterschalten. Läuft jetzt über den eigenen Server.",
-  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=175",
-  "checksum": "89a9e12bf407a6bcb08f610b45702301f9fbfbfb8fa9f939e655431936b3355e",
-  "minNative": 175
+  "notes": "Neu: Magic gegen den Computer (unter Freunde, Spielen, Computer), mit eigenen Decks oder Fertigdecks, auch Commander. Der Magic-Tisch kennt jetzt Stapel, Auslöser und den Kampf nach den Regeln. Nach einem Funkloch werden verpasste Züge nachgeholt. Kartendaten kommen vom eigenen Server. Anmelden klappt auch mit Großbuchstaben in der E-Mail.",
+  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=177",
+  "checksum": "32eeee2f237cc94f4d86fcda6086d22ec8d9156138c791e69dad897535c0719c",
+  "minNative": 177
 }

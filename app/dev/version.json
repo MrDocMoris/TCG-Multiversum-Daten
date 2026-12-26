@@ -1,10 +1,10 @@
 {
-  "build": 177,
-  "version": "2.55",
-  "size": 12677197,
+  "build": 179,
+  "version": "2.57",
+  "size": 12810796,
   "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
-  "notes": "Neu: Magic gegen den Computer (unter Freunde, Spielen, Computer), mit eigenen Decks oder Fertigdecks, auch Commander. Der Magic-Tisch kennt jetzt Stapel, Auslöser und den Kampf nach den Regeln. Nach einem Funkloch werden verpasste Züge nachgeholt. Kartendaten kommen vom eigenen Server. Anmelden klappt auch mit Großbuchstaben in der E-Mail.",
-  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=177",
-  "checksum": "32eeee2f237cc94f4d86fcda6086d22ec8d9156138c791e69dad897535c0719c",
+  "notes": "Magic: Karten lassen sich in jeder Auswahl groß ansehen. Ein Tipp auf einen Eintrag im Protokoll zeigt den Effekt. Planeswalker kann man angreifen. Viel mehr Karten laufen von selbst, in den Commander-Fertigdecks rund 94 von 100. Einige Regeln fehlen noch.",
+  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=179",
+  "checksum": "5eb954cd63a2d6d3d4071852494e4d205f5598d453a54e0cb8480e444e494a8d",
   "minNative": 177
 }

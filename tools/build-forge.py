@@ -61,6 +61,8 @@ if len(sys.argv) > 3:
     KOPF = {'Name': 'n', 'ManaCost': 'mc', 'Types': 't', 'PT': 'pt', 'Loyalty': 'loy', 'Defense': 'def', 'Colors': 'c'}
     LISTE = {'A': 'A', 'T': 'T', 'S': 'R', 'R': 'E', 'K': 'K'}
     WORT = re.compile(r'[A-Za-z0-9_]+')
+    NACH = re.compile(r'(?:GE|GT|LE|LT|EQ|NE)([A-Za-z0-9]+)')   # „SVarCompare$ GTY“ und „cmcLEX“ meinen die SVars Y und X
+    IMMER = {'GiftAbility'}   # wird nur über ein Schlüsselwort benutzt
     def seiten(text):
         """Alle Seiten einer Kartendatei; von den SVars bleiben nur die, die irgendwo benutzt werden"""
         alle, cur, art = [], {}, ''
@@ -79,10 +81,11 @@ if len(sys.argv) > 3:
         for f in alle:
             sv = f.get('S')
             if not sv: continue
-            offen = [w for l in 'ATREK' for x in f.get(l, []) for w in WORT.findall(x)]; da = set()
+            offen = [w for l in 'ATREK' for x in f.get(l, []) for w in WORT.findall(x)] + list(IMMER); da = set()
             while offen:
                 w = offen.pop()
-                if w in sv and w not in da: da.add(w); offen.extend(WORT.findall(sv[w]))
+                for x in [w, *NACH.findall(w)]:
+                    if x in sv and x not in da: da.add(x); offen.extend(WORT.findall(sv[x]))
             f['S'] = {k: v for k, v in sv.items() if k in da}
             if not f['S']: del f['S']
         return alle, art

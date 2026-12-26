@@ -62,7 +62,7 @@ if len(sys.argv) > 3:
     LISTE = {'A': 'A', 'T': 'T', 'S': 'R', 'R': 'E', 'K': 'K'}
     WORT = re.compile(r'[A-Za-z0-9_]+')
     NACH = re.compile(r'(?:GE|GT|LE|LT|EQ|NE)([A-Za-z0-9]+)')   # „SVarCompare$ GTY“ und „cmcLEX“ meinen die SVars Y und X, „…_P1P1_Anzahl“ die SVar Anzahl
-    IMMER = {'GiftAbility'}   # wird nur über ein Schlüsselwort benutzt
+    IMMER = {'GiftAbility', 'TrigNotTribute'}   # werden nur über ein Schlüsselwort benutzt
     def seiten(text):
         """Alle Seiten einer Kartendatei; von den SVars bleiben nur die, die irgendwo benutzt werden"""
         alle, cur, art = [], {}, ''
@@ -77,6 +77,7 @@ if len(sys.argv) > 3:
             elif k == 'SVar':
                 a, _, b = v.partition(':')
                 if _: cur.setdefault('S', {})[a] = DROP2.sub('', b.strip())
+            else: cur.setdefault('?', []).append((k, v))
         alle.append(cur)
         for f in alle:
             sv = f.get('S')
@@ -89,9 +90,18 @@ if len(sys.argv) > 3:
             f['S'] = {k: v for k, v in sv.items() if k in da}
             if not f['S']: del f['S']
         return alle, art
+    # Eine Seite ohne eigenen Namen ist der Nachdruck einer anderen Karte („Vorbereitet“): Eine ihrer Angaben nennt diese Karte, deren Vorderseite gilt dann auch hier
+    karten = [seiten(open(f, encoding='utf-8', errors='replace').read()) for f in sorted(glob.glob(f'{src}/cardsfolder/**/*.txt', recursive=True))]
+    vorn = {alle[0]['n'].lower(): alle[0] for alle, _ in karten if alle[0].get('n')}
+    for alle, art in karten:
+        for i, x in enumerate(alle[1:], 1):
+            if x.get('n'): continue
+            hier = {k: v for k, v in x.items() if k != '?'}; mehr = x.get('?', []); wie = next((vorn[v.lower()] for _, v in mehr if v.lower() in vorn), None)
+            print('Seite ohne Namen:', alle[0].get('n'), art, mehr[:4], '->', wie['n'] if wie else 'nicht gefunden')
+            if wie: alle[i] = {**{k: v for k, v in wie.items() if k != '?'}, **hier}
+        for x in alle: x.pop('?', None)
     shards2, n2 = [dict() for _ in range(64)], 0
-    for f in sorted(glob.glob(f'{src}/cardsfolder/**/*.txt', recursive=True)):
-        alle, art = seiten(open(f, encoding='utf-8', errors='replace').read())
+    for alle, art in karten:
         name = alle[0].get('n')
         if not name: continue
         rec = {k: v for k, v in alle[0].items() if k in 'ATRESK' and v}
@@ -104,6 +114,7 @@ if len(sys.argv) > 3:
     tok2 = {}
     for f in sorted(glob.glob(f'{src}/tokenscripts/*.txt')):
         alle, art = seiten(open(f, encoding='utf-8', errors='replace').read()); d, key = alle[0], os.path.basename(f)[:-4]
+        for x in alle: x.pop('?', None)
         t = {'n': d.get('n') or key, 'pt': d.get('pt', ''), 't': d.get('t', ''), 'c': d.get('c', ''), 'k': d.get('K', []), 'a': d.get('A', [])}
         t.update({k: d[k] for k in 'TRES' if d.get(k)})
         if len(alle) > 1: t['F'] = [{k: v for k, v in x.items() if v} for x in alle[1:]]

@@ -1,10 +1,10 @@
 {
-  "build": 179,
-  "version": "2.57",
-  "size": 12810796,
+  "build": 180,
+  "version": "2.58",
+  "size": 12844078,
   "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
-  "notes": "Magic: Karten lassen sich in jeder Auswahl groß ansehen. Ein Tipp auf einen Eintrag im Protokoll zeigt den Effekt. Planeswalker kann man angreifen. Viel mehr Karten laufen von selbst, in den Commander-Fertigdecks rund 94 von 100. Einige Regeln fehlen noch.",
-  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=179",
-  "checksum": "5eb954cd63a2d6d3d4071852494e4d205f5598d453a54e0cb8480e444e494a8d",
+  "notes": "Neues Design mit zwei Ansichten: Sammler und Händler. Magic: Karten, die eine Karte des Gegners auf die Hand, ins Exil oder in den Friedhof schicken oder übernehmen, wirken jetzt wirklich (Fehler aus 2.57). Dazu viele weitere Regeln, zum Beispiel Schaden verhindern, eine Karte nennen und Flüche.",
+  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=180",
+  "checksum": "c709621b689efec95c41431d691d7b0277df76cae38e183a93cad496cadea5b6",
   "minNative": 177
 }

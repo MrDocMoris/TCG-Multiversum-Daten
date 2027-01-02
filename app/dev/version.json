@@ -1,10 +1,10 @@
 {
-  "build": 185,
-  "version": "2.63",
-  "size": 12969299,
+  "build": 186,
+  "version": "2.64",
+  "size": 12995156,
   "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
-  "notes": "In der großen Kartenansicht kannst du jetzt durch deine Hand blättern, durch Wischen oder mit den Pfeilen. Das geht auch im Friedhof und im Exil. Magic: Rund 1.000 weitere Karten laufen ganz von selbst, und „Immer wenn …“-Fähigkeiten reagieren richtig auf das, was beim Gegner passiert. Viele Fehler behoben, zum Beispiel bei Domri Rade, Genesis Ultimatum, Squirrel Nest, Skyclave Apparition und Kroxa.",
-  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=185",
-  "checksum": "9d9d8ead4cfbf43e495f0d630adde85d5949b86d09bb317728534325ed88d6f4",
+  "notes": "Magic: Rund 500 Karten, die bisher still nichts oder das Falsche taten, funktionieren jetzt, zum Beispiel Meren of Clan Nel Toth, Avacyn, Angel of Horror und Gideon Jura. Betäubungs-, Schutz- und Endgültigkeitsmarken wirken und stehen schon auf der kleinen Karte am Tisch. Die Wirkungstexte sind jetzt in verständlichem Deutsch.",
+  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=186",
+  "checksum": "76b493726fbb8af3b0e24acab8771b78796220d612ab9fd52d18f7898a34ef52",
   "minNative": 177
 }

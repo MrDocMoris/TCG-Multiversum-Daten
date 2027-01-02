@@ -1,10 +1,10 @@
 {
-  "build": 183,
-  "version": "2.61",
-  "size": 12929351,
+  "build": 185,
+  "version": "2.63",
+  "size": 12969299,
   "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/TCG-Multiversum-DEV.apk",
-  "notes": "Magic läuft viel mehr von selbst: zusätzliche Kampfphasen und Züge, Mutieren, Räume mit zwei Türen, der Eine Ring, Tag und Nacht, Schaden umleiten oder ersetzen, besonderes Mana, Tribut und Fallen. Das Protokoll zeigt Manasymbole und erklärt Wirkungen mit Dauer. Behoben: Bei rund 300 Karten landeten die übrigen angesehenen Karten am falschen Ort, das Protokoll nannte manchmal geheime Karten, und Commander-Partien starten wieder mit 40 Leben.",
-  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=183",
-  "checksum": "8e90dc9c3e8bed21fd89500d038cb742ae5b27a2ff707ec2d6379449f0dadc97",
+  "notes": "In der großen Kartenansicht kannst du jetzt durch deine Hand blättern, durch Wischen oder mit den Pfeilen. Das geht auch im Friedhof und im Exil. Magic: Rund 1.000 weitere Karten laufen ganz von selbst, und „Immer wenn …“-Fähigkeiten reagieren richtig auf das, was beim Gegner passiert. Viele Fehler behoben, zum Beispiel bei Domri Rade, Genesis Ultimatum, Squirrel Nest, Skyclave Apparition und Kroxa.",
+  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/dev/web.zip?v=185",
+  "checksum": "9d9d8ead4cfbf43e495f0d630adde85d5949b86d09bb317728534325ed88d6f4",
   "minNative": 177
 }

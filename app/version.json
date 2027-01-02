@@ -1,7 +1,10 @@
 {
- "build": 145,
- "version": "2.23",
- "size": 12125811,
- "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
- "notes": "Weniger Auswahl (Stufen Einfach/Sammler/Händler, 5 Reiter, kürzere Menüs), Sammlungen gehören zum Konto, Testliste wie bei Familien-Multiversum, Stabilität & Barrierefreiheit"
+  "build": 187,
+  "version": "2.65",
+  "size": 13742534,
+  "apk": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/TCG-Multiversum.apk",
+  "notes": "Neues, schlichtes Design mit zwei Ansichten (Sammler und Händler). Magic gegen den Computer, mit Stapel und Kampf nach den Regeln, die meisten Karten wirken von selbst. Sammlung, Decks, Verkäufe und Einstellungen bleiben erhalten. Diese APK einmal installieren, danach kommen Updates meist von selbst.",
+  "web": "https://raw.githubusercontent.com/MrDocMoris/cardscan-daten/main/app/web.zip?v=187",
+  "checksum": "5c525ba837937b2e761966a6886b12e3df4eb510278961c53514a1d36a6c68ee",
+  "minNative": 187
 }
